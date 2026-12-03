@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+flow_output/
+output/
+*.mp4
+*.mov
+*.wav
+*.xml
